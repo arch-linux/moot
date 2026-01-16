@@ -28,7 +28,7 @@ npm install -g @mootmcp/server
 ### From source
 
 ```bash
-git clone https://github.com/archlinuxusa/moot.git
+git clone https://github.com/arch-linux/moot.git
 cd moot
 npm install
 npm run build

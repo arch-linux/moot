@@ -32,12 +32,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/archlinuxusa/moot.git"
+    "url": "git+https://github.com/arch-linux/moot.git"
   },
   "bugs": {
-    "url": "https://github.com/archlinuxusa/moot/issues"
+    "url": "https://github.com/arch-linux/moot/issues"
   },
-  "homepage": "https://github.com/archlinuxusa/moot#readme",
+  "homepage": "https://github.com/arch-linux/moot#readme",
   "publishConfig": {
     "access": "public"
   },

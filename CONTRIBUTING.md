@@ -6,7 +6,7 @@ Thanks for your interest in contributing to Moot! This document outlines how to 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/archlinuxusa/moot.git
+   git clone https://github.com/arch-linux/moot.git
    cd moot
    ```
 
