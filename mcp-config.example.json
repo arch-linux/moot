@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "moot": {
+      "command": "node",
+      "args": ["/Users/archlinuxusa/Desktop/Moot/dist/index.js"]
+    }
+  }
+}
